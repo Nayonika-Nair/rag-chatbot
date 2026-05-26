@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
+
+# Environment
+.env
+
+# Vector DB / embeddings
+backend/vectorstore/
+
+# Vite
+dist/

@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Pixelify Sans', sans-serif;
+  background: linear-gradient(
+    to bottom,
+    #a8d5a2,
+    #7fb77e,
+    #5b8c5a
+  );
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.chat-container {
+  width: 100%;
+  max-width: 1200px;
+  background: #f7f2df;
+  border: 8px solid #355e3b;
+  box-shadow: 0 0 0 8px #1f3d24;
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  overflow: hidden;
+}
+
+.sidebar {
+  background: #4b7b4f;
+  padding: 20px;
+  border-right: 8px solid #355e3b;
+  color: white;
+}
+
+.logo-box {
+  background: #d9f3d2;
+  color: #1f3d24;
+  border: 5px solid #1f3d24;
+  padding: 16px;
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+  box-shadow: 5px 5px 0 #1f3d24;
+}
+
+.menu-btn {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 15px;
+  border: 5px solid #1f3d24;
+  background: #b6d99e;
+  font-family: 'Pixelify Sans', sans-serif;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 5px 5px 0 #1f3d24;
+}
+
+.about-box {
+  margin-top: 30px;
+  background: #f7f2df;
+  color: #1f3d24;
+  border: 5px solid #1f3d24;
+  padding: 16px;
+  line-height: 1.7;
+  box-shadow: 5px 5px 0 #1f3d24;
+}
+
+.main-chat {
+  display: flex;
+  flex-direction: column;
+  min-height: 700px;
+}
+
+.header {
+  background: #6f9f72;
+  color: white;
+  padding: 25px;
+  text-align: center;
+  border-bottom: 8px solid #355e3b;
+}
+
+.header h1 {
+  font-size: 42px;
+}
+
+.messages {
+  flex: 1;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.message {
+  padding: 20px;
+  border: 5px solid #1f3d24;
+  font-size: 22px;
+  line-height: 1.6;
+  max-width: 80%;
+  box-shadow: 5px 5px 0 #1f3d24;
+}
+
+.user {
+  align-self: flex-end;
+  background: #c7f2b4;
+}
+
+.bot {
+  align-self: flex-start;
+  background: #fffdf5;
+}
+
+.input-area {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  background: #6f9f72;
+  border-top: 8px solid #355e3b;
+}
+
+.input-box {
+  flex: 1;
+  padding: 20px;
+  font-size: 22px;
+  font-family: 'Pixelify Sans', sans-serif;
+  border: 5px solid #1f3d24;
+  outline: none;
+  resize: none;
+}
+
+.send-btn {
+  width: 150px;
+  border: 5px solid #1f3d24;
+  background: #ff9ac1;
+  color: white;
+  font-size: 24px;
+  font-family: 'Pixelify Sans', sans-serif;
+  cursor: pointer;
+  box-shadow: 5px 5px 0 #1f3d24;
+}
+
+.send-btn:hover {
+  transform: translate(-2px, -2px);
+}
+
+.loading {
+  font-size: 24px;
+  color: #355e3b;
+}
